@@ -12,10 +12,13 @@ Gem::Specification.new do |s|
   s.homepage    = 'https://cenit.io'
   s.summary     = 'Provides functionality to manage Cenit Tokens.'
   s.license     = 'MIT'
+  s.required_ruby_version = '>= 3.2.0'
 
   s.files = Dir['{app,config,db,lib}/**/*', 'MIT-LICENSE', 'Rakefile', 'README.md']
   s.test_files = Dir['test/**/*']
 
-  s.add_dependency 'rails', '>= 4.2.5'
-  s.add_dependency 'mongoid', '>= 5.0.1'
+  s.add_dependency 'rails', '>= 7.1', '< 7.2'
+  s.add_dependency 'mongoid', '>= 8.0', '< 9.0'
+  s.add_runtime_dependency 'cenit-config'
+  s.add_runtime_dependency 'cenit-multi_tenancy'
 end

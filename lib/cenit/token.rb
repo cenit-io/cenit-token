@@ -1,3 +1,4 @@
+require 'cenit/config'
 require 'cenit/token/engine'
 
 module Cenit
